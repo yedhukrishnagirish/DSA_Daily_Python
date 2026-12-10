@@ -5,7 +5,7 @@ def max_profit(array):
         if current_stock >= ele:
             current_stock = ele
             current_index = i
-            # print("length ",len(array))
+            # print("length ",len(array))best
             while current_index < len(array):
                 # print(current_index)
                 current_profit = array[current_index] - current_stock
