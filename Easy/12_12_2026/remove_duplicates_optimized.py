@@ -11,7 +11,7 @@ def remove_duplicates(nums):
             pos += 1
 
         i += 1
-
+    print(nums)
     return pos
 
 
