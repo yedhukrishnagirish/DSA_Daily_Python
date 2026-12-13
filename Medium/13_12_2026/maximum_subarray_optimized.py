@@ -2,7 +2,6 @@ import math
 def max_subarray(nums):
     max_sum = nums[0]
     current_sum = nums[0]
-    current_window_sum = nums[0]
     i=1
 
     if len(nums) == 1:
